@@ -1,0 +1,7 @@
+export const users = [
+  {
+    username: "admin",
+    email: "admin@gmail.com",
+    password: "123456",
+  },
+];
